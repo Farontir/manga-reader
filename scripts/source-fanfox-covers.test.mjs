@@ -13,7 +13,7 @@ it('returns a stable Fanfox cover URL without expiring token parameters', async 
       fetch: async () => ({
         status: 200,
         body: `<div class="detail-info-right-title-font">Example</div>
-          <div class="detail-info-cover"><img src="https://fmcdn.mfcdn.net/store/manga/106/cover.jpg?token=old&ttl=1&v=123"></div>`,
+          <div class="detail-info-cover"><img src="http://fmcdn.mfcdn.net/store/manga/106/cover.jpg?token=old&ttl=1&v=123"></div>`,
       }),
     },
   };

@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "id": "net.fanfox.en",
   "name": "Fanfox",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "language": "en",
   "contentRating": "adult",
   "allowedHosts": ["fanfox.net", "m.fanfox.net"],
-  "bundle": "./bundle.js",
-  "sha256": "1e5d0e1b873524ff4d2226c31339dce4b8dc938a8319c05d031a2b6c94c124e9"
+  "bundle": "./bundle.js?v=1.0.2",
+  "sha256": "7b4ff7d266a5098f30419ae34d21a3bb19a08aa2fc7a42078f56756c00fa5578"
 }
