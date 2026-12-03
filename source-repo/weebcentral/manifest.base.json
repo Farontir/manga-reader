@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "id": "com.weebcentral.en",
   "name": "WeebCentral",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "language": "en",
   "contentRating": "adult",
   "allowedHosts": ["weebcentral.com"],
-  "bundle": "./bundle.js"
+  "bundle": "./bundle.js?v=1.0.2"
 }

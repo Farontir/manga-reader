@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "id": "com.weebcentral.en",
   "name": "WeebCentral",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "language": "en",
   "contentRating": "adult",
   "allowedHosts": ["weebcentral.com"],
-  "bundle": "./bundle.js",
-  "sha256": "829f905f8cce250576634ec808ab6ad4c5ef2c5bddb81b5d883a51e1f9b1537f"
+  "bundle": "./bundle.js?v=1.0.2",
+  "sha256": "59d815538a205a6d5741becac703033eeffc8c0fde61ad600b5f09d62304485b"
 }

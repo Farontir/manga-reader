@@ -4,7 +4,7 @@ import { runInNewContext } from 'node:vm';
 // Check actual image responses throughout chapters; a valid chapter listing alone
 // does not mean that its middle and final pages can be read on a device.
 const samples = {
-  asurascans: { id: '/comics/the-heavenly-demon-wants-a-quiet-life-1bb35e56' },
+  asurascans: { query: 'Omniscient Reader' },
   mangabats: { id: '/manga/martial-peak' },
   mangakakalot: { id: '/manga/martial-peak' },
   flamecomics: { query: 'Black Haze' },

@@ -14,8 +14,9 @@ it('keeps pages from both current and older WeebCentral image hosts', async () =
       fetch: async () => ({
         status: 200,
         body: `<section id="chapter-images">
-          <img src="https://temp.compsci88.com/manga/new/001.jpg">
-          <img src="https://hot.planeptune.us/manga/old/002.png">
+          <img src="https://scans-hot.planeptune.us/manga/current/001.png">
+          <img src="https://temp.compsci88.com/manga/previous/002.jpg">
+          <img src="https://hot.planeptune.us/manga/old/003.png">
           <img src="https://unrelated.example/003.jpg">
         </section>`,
       }),
@@ -24,8 +25,9 @@ it('keeps pages from both current and older WeebCentral image hosts', async () =
   runInNewContext(bundle, sandbox);
   const pages = await sandbox.source.pages('/chapters/01J76XYYRBXSRBVGVWAA4MZMD8');
   expect(pages.map((page) => page.url)).toEqual([
-    'https://temp.compsci88.com/manga/new/001.jpg',
-    'https://hot.planeptune.us/manga/old/002.png',
+    'https://scans-hot.planeptune.us/manga/current/001.png',
+    'https://temp.compsci88.com/manga/previous/002.jpg',
+    'https://hot.planeptune.us/manga/old/003.png',
   ]);
   expect(pages.every((page) => page.headers.Referer === 'https://weebcentral.com/')).toBe(true);
 });
